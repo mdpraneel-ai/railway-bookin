@@ -356,3 +356,29 @@ footer {
         display: none;
     }
 }
+
+
+
+
+
+#dfa-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.dfa-image {
+    width: 90%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: block;
+}
+
+
+
+
+
+
+
+

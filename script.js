@@ -457,4 +457,18 @@ document.getElementById("resetBtn")
 });
 
 // Initial DFA display
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 updateDFA();
